@@ -1,0 +1,9 @@
+[project]
+name = "ai-study-helper"
+version = "0.1.0"
+description = "Structured LLM answers with Pydantic AI"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic-ai-slim[google,openai]>=2.80,<3",
+    "python-dotenv>=1.0",
+]
